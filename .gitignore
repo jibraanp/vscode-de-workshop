@@ -8,3 +8,6 @@ __pycache__/
 
 # Files the pipelines write
 output/
+
+
+.vscode/
